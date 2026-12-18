@@ -1,0 +1,120 @@
+{
+  "version": "159.0.8154.107",
+  "matrix": [
+    {
+      "arena": 0,
+      "mode": 0,
+      "weapon": 0,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 0,
+      "mode": 0,
+      "weapon": 1,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 0,
+      "mode": 0,
+      "weapon": 2,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 0,
+      "mode": 1,
+      "weapon": 0,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    },
+    {
+      "arena": 0,
+      "mode": 1,
+      "weapon": 1,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    },
+    {
+      "arena": 0,
+      "mode": 1,
+      "weapon": 2,
+      "header": "FLUX   0.0%\n3:00\n0.1%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    },
+    {
+      "arena": 1,
+      "mode": 0,
+      "weapon": 0,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 1,
+      "mode": 0,
+      "weapon": 1,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 1,
+      "mode": 0,
+      "weapon": 2,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n◇ R1\n◇ R2\n◇ R3"
+    },
+    {
+      "arena": 1,
+      "mode": 1,
+      "weapon": 0,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    },
+    {
+      "arena": 1,
+      "mode": 1,
+      "weapon": 1,
+      "header": "FLUX   0.0%\n3:00\n0.0%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    },
+    {
+      "arena": 1,
+      "mode": 1,
+      "weapon": 2,
+      "header": "FLUX   0.0%\n3:00\n0.1%   EMBER\n0 PTS\n◇ R1\n◇ R2\n◇ R3\n0 PTS"
+    }
+  ],
+  "errors": [],
+  "assets": [
+    {
+      "url": "http://127.0.0.1:4173/assets/index-BLbPhNn3.js",
+      "bytes": 38366
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/three-BHrTpL5F.js",
+      "bytes": 138569
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/physics-Bk9zrqjz.js",
+      "bytes": 1643880
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-BTpbzHMY.css",
+      "bytes": 5646
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/space-grotesk-latin-600-normal-DjKNqYRj.woff2",
+      "bytes": 13284
+    },
+    {
+      "url": "http://127.0.0.1:4173/mark.svg",
+      "bytes": 205
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/barlow-latin-900-italic-DUZKuE6m.woff2",
+      "bytes": 23672
+    },
+    {
+      "url": "http://127.0.0.1:4173/mark.svg",
+      "bytes": 205
+    },
+    {
+      "url": "http://127.0.0.1:4173/mark.svg",
+      "bytes": 205
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+      "bytes": 22444
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "browser": "159.0.8154.58",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 6GB Laptop GPU (0x000025EC) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rounds": [
+    {
+      "seconds": 184.767,
+      "perf": [
+        4319,
+        3.79999999850952,
+        6.900000000001455,
+        7.100000000005821,
+        10.099999999998545
+      ],
+      "result": "Kalah\n\nFlux 23.1% · Ember 30.8% · Netral 46.1%\n\nPilot\tm²\tKO\t+\tPts\nNova\t9.1\t0\t0\t36\nPiko\t192.6\t1\t3\t895\nBolt\t295.2\t6\t0\t1480\nAtlas\t342.3\t11\t0\t1919\nAxel\t301.0\t4\t2\t1453\nHelix\t235.8\t3\t1\t1118\nEcho\t332.5\t8\t1\t1755\nIon\t210.8\t5\t0\t1093\nMain lagi\nMenu"
+    }
+  ],
+  "errors": []
+}

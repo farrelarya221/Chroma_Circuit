@@ -1,0 +1,40 @@
+{
+  "browser": "159.0.8154.107",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 6GB Laptop GPU (0x000025EC) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rounds": [
+    {
+      "seconds": 184.843,
+      "perf": [
+        4319,
+        4.300000000012005,
+        6.900000000001455,
+        7.100000000002183,
+        8.200000000004366
+      ],
+      "result": "KALAH\n\nFlux 20.2% · Ember 25.8% · Netral 54%\n\nGANTI LAPISAN\nPilot\tm²\tKO\tAssist\tPts\nNova\t9.3\t0\t0\t37\nPiko\t291.0\t5\t1\t1439\nBolt\t211.9\t5\t0\t1097\nAtlas\t198.2\t6\t0\t1092\nAxel\t226.2\t5\t1\t1179\nHelix\t281.7\t3\t0\t1276\nEcho\t172.6\t5\t0\t940\nIon\t207.1\t3\t1\t1003\nMAIN LAGI\nMENU UTAMA"
+    },
+    {
+      "seconds": 184.929,
+      "perf": [
+        4319,
+        5.2000000000116415,
+        6.900000000023283,
+        7.100000000005821,
+        8.300000000017462
+      ],
+      "result": "KALAH\n\nFlux 20.5% · Ember 33.2% · Netral 46.3%\n\nGANTI LAPISAN\nPilot\tm²\tKO\tAssist\tPts\nNova\t10.3\t0\t0\t41\nPiko\t363.8\t7\t2\t1855\nBolt\t220.5\t10\t0\t1381\nAtlas\t200.0\t4\t2\t1049\nAxel\t264.7\t7\t1\t1433\nHelix\t287.2\t5\t1\t1423\nEcho\t366.0\t6\t2\t1814\nIon\t204.5\t3\t0\t967\nMAIN LAGI\nMENU UTAMA"
+    },
+    {
+      "seconds": 184.913,
+      "perf": [
+        4319,
+        2.1000000000349246,
+        6.900000000023283,
+        7.100000000034925,
+        8.100000000034925
+      ],
+      "result": "KALAH\n\nFlux 19.5% · Ember 20.8% · Netral 59.7%\n\nGANTI LAPISAN\nPilot\tm²\tKO\tAssist\tPts\nNova\t8.9\t0\t0\t35\nPiko\t351.3\t9\t1\t1880\nBolt\t166.6\t4\t1\t891\nAtlas\t102.5\t1\t0\t459\nAxel\t257.3\t7\t0\t1379\nHelix\t161.0\t1\t0\t694\nEcho\t34.1\t0\t0\t136\nIon\t277.6\t5\t0\t1360\nMAIN LAGI\nMENU UTAMA"
+    }
+  ],
+  "errors": []
+}
